@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+tier1_CTCF_K562.npz
+tier1_cache/
+results/cache/
+report/

@@ -1,0 +1,274 @@
+===== query #0 (test index 15) =====
+dice_gradient  edits= 6  P(bound): 0.006 -> 0.995   second model: 0.967
+pos        30        40        50        60        70
+original TCCTGCCGAGAGGCCCCGGCGCGCCGGGGGTGCTCAAGCGGGTCCCC
+counterf TCCTGCAGAGAGGCCCCGTCGCGCCGGTGGTGCTCAAGGGCGCCCCC
+edits          ^           ^        ^          ^ ^ ^
+FIMO hit
+
+dice_gradient  edits= 5  P(bound): 0.006 -> 0.804   second model: 0.034
+pos        30        40        50        60        70
+original TCCTGCCGAGAGGCCCCGGCGCGCCGGGGGTGCTCAAGCGGGTCCCC
+counterf TCCTGCCGAGAGGCCCCAGCGCGCAGGCGGTGCTCGAGCGCGTCCCC
+edits                     ^      ^  ^       ^    ^
+FIMO hit
+
+dice_gradient  edits=16  P(bound): 0.006 -> 1.000   second model: 0.984
+pos        30        40        50        60        70
+original TCCTGCCGAGAGGCCCCGGCGCGCCGGGGGTGCTCAAGCGGGTCCCC
+counterf TCCTGGCTAGAGGCGGCGCCGTGCCCTTAGTGCCCAGCTGCGCCCCC
+edits         ^ ^      ^^  ^  ^   ^^^^    ^  ^^^ ^ ^
+FIMO hit
+
+dice_gradient  edits=16  P(bound): 0.006 -> 1.000   second model: 1.000
+pos        30        40        50        60        70
+original TCCTGCCGAGAGGCCCCGGCGCGCCGGGGGTGCTCAAGCGGGTCCCC
+counterf TCTTGCCGGTAGGCGATGGCGCCCCCCTAGGGGTCAGGCTGTTCCCC
+edits      ^     ^^    ^^^     ^  ^^^^ ^ ^   ^  ^ ^
+FIMO hit
+
+dice_genetic   edits=23  P(bound): 0.006 -> 0.999   second model: 0.999
+pos        30        40        50        60        70
+original TCCTGCCGAGAGGCCCCGGCGCGCCGGGGGTGCTCAAGCGGGTCCCC
+counterf TCAGCGCGGGGAGCGAGCGCCACCTGTGGGCCTCCAAGGGGAGCCCC
+edits      ^^^^  ^ ^^  ^^^^  ^^^ ^ ^   ^^^^    ^  ^^
+FIMO hit                 [-------------]
+FIMO hit                              [-------------]
+         created GCGCCACCTGTGGGC (-) at 44-58, p = 1.7e-05
+         created GCCTCCAAGGGGAGC (+) at 57-71, p = 8.1e-05
+
+dice_genetic   edits=25  P(bound): 0.006 -> 0.998   second model: 1.000
+pos        30        40        50        60        70
+original TCCTGCCGAGAGGCCCCGGCGCGCCGGGGGTGCTCAAGCGGGTCCCC
+counterf TCAGTCAGGGCAGAAAGGGCCACCTAGCGGGCTTCAATGGCAACCCC
+edits      ^^^ ^ ^ ^^ ^^^^   ^^^ ^^ ^  ^^^    ^^ ^^^
+FIMO hit                 [-------------]
+         created GGGCCACCTAGCGGG (-) at 44-58, p = 7.1e-05
+
+dice_genetic   edits=25  P(bound): 0.006 -> 0.936   second model: 0.988
+pos        30        40        50        60        70
+original TCCTGCCGAGAGGCCCCGGCGCGCCGGGGGTGCTCAAGCGGGTCCCC
+counterf TCTCACCGTTATGCCCTCTCCAGAGGGAGGCAGCAGAGGACCACCCC
+edits      ^^^   ^^ ^    ^^^ ^^ ^^  ^  ^^^^^^  ^^^^^
+FIMO hit                   [-------------]
+         created TCCAGAGGGAGGCAG (+) at 46-60, p = 8.9e-05
+
+dice_genetic   edits=24  P(bound): 0.006 -> 0.594   second model: 0.064
+pos        30        40        50        60        70
+original TCCTGCCGAGAGGCCCCGGCGCGCCGGGGGTGCTCAAGCGGGTCCCC
+counterf TCTTCCAGGCAGAAGGCAGCGCGCCCCCACAGCGCTCCCTCACCCCC
+edits      ^ ^ ^ ^^  ^^^^ ^       ^^^^^^  ^ ^^^ ^^^^
+FIMO hit
+
+greedy         edits= 2  P(bound): 0.006 -> 0.698   second model: 0.505
+pos        30        40        50        60        70
+original TCCTGCCGAGAGGCCCCGGCGCGCCGGGGGTGCTCAAGCGGGTCCCC
+counterf TCCTGCCGAGAGGCCCCGGCGCGCCGGGGGTGCTCAAGCGCGCCCCC
+edits                                            ^ ^
+FIMO hit
+
+greedy         edits= 2  P(bound): 0.006 -> 0.647   second model: 0.040
+pos        30        40        50        60        70
+original TCCTGCCGAGAGGCCCCGGCGCGCCGGGGGTGCTCAAGCGGGTCCCC
+counterf TCCTGCCGAGAGGCGCCGGCGCGCCGGGGGTGCTCAAGCGCGTCCCC
+edits                  ^                         ^
+FIMO hit
+
+greedy         edits= 3  P(bound): 0.006 -> 0.940   second model: 0.219
+pos        30        40        50        60        70
+original TCCTGCCGAGAGGCCCCGGCGCGCCGGGGGTGCTCAAGCGGGTCCCC
+counterf TCCTGCCGAGAGGCGGCGGCGCGCCGGGGGTGCTCAAGCGTGTCCCC
+edits                  ^^                        ^
+FIMO hit
+
+greedy         edits= 3  P(bound): 0.006 -> 0.730   second model: 0.087
+pos        30        40        50        60        70
+original TCCTGCCGAGAGGCCCCGGCGCGCCGGGGGTGCTCAAGCGGGTCCCC
+counterf TCCTGCCGAGAGGCGGCGGCGCGCCGGGGGTGCTCAAGCGTGTCCCC
+edits                  ^^                        ^
+FIMO hit
+
+===== query #1 (test index 97) =====
+dice_gradient  edits= 8  P(bound): 0.006 -> 0.992   second model: 0.992
+pos        30        40        50        60        70
+original GCATGCCAGCCAATGGCAGCGGGTCTGACTGCCCATGCAGGTCACGC
+counterf GCACGCCAGCAGGCGGCAGCGGGTCTGACTTCCTATGCTGGTCACGC
+edits       ^      ^^^^                ^  ^    ^
+FIMO hit     [-------------]
+         created GCCAGCAGGCGGCAG (+) at 32-46, p = 3.2e-06
+
+dice_gradient  edits= 4  P(bound): 0.006 -> 0.804   second model: 0.961
+pos        30        40        50        60        70
+original GCATGCCAGCCAATGGCAGCGGGTCTGACTGCCCATGCAGGTCACGC
+counterf GCATGCCACCCAATGGCAGCGGTTGTTACTGCCCATGCAGGTCACGC
+edits            ^             ^ ^ ^
+FIMO hit
+
+dice_gradient  edits= 4  P(bound): 0.006 -> 1.000   second model: 0.904
+pos        30        40        50        60        70
+original GCATGCCAGCCAATGGCAGCGGGTCTGACTGCCCATGCAGGTCACGC
+counterf GCATGCCAGCCAATGGCAGCGGGTCCGACTCCCCCTACAGGTCACGC
+edits                             ^    ^   ^ ^
+FIMO hit                            [-------------]
+         created ACTCCCCCTACAGGT (-) at 55-69, p = 3.2e-05
+
+dice_gradient  edits= 8  P(bound): 0.006 -> 0.896   second model: 0.034
+pos        30        40        50        60        70
+original GCATGCCAGCCAATGGCAGCGGGTCTGACTGCCCATGCAGGTCACGC
+counterf GCTTGCCAGCCAATGGCAGTGCCACTGGCTGCCCATGGAGGACACGC
+edits      ^                ^ ^^^   ^         ^   ^
+FIMO hit
+
+dice_genetic   edits=27  P(bound): 0.006 -> 0.637   second model: 0.314
+pos        30        40        50        60        70
+original GCATGCCAGCCAATGGCAGCGGGTCTGACTGCCCATGCAGGTCACGC
+counterf GCACGGGCGACCTGTAGGCTGTGCTCGGCGTCCGATGTCCATTACGC
+edits       ^ ^^^ ^ ^^^^^^^^^ ^ ^^^ ^ ^^  ^   ^^^^ ^
+FIMO hit
+
+dice_genetic   edits=27  P(bound): 0.006 -> 0.998   second model: 0.993
+pos        30        40        50        60        70
+original GCATGCCAGCCAATGGCAGCGGGTCTGACTGCCCATGCAGGTCACGC
+counterf GCCAGGGCACTGCAGAGCCCGCACCTGACCACAAAGGGGCAGCACGC
+edits      ^^ ^^^^ ^^^^ ^^^^  ^^^     ^^ ^^ ^ ^^^^^
+FIMO hit                            [-------------]
+         created ACCACAAAGGGGCAG (+) at 55-69, p = 3.2e-05
+
+dice_genetic   edits=26  P(bound): 0.006 -> 0.627   second model: 0.396
+pos        30        40        50        60        70
+original GCATGCCAGCCAATGGCAGCGGGTCTGACTGCCCATGCAGGTCACGC
+counterf GCCCACCGTCCCTACGCCACCTTCTAGACGGAGGATGGTCTTTACGC
+edits      ^^^  ^^  ^^^^  ^^ ^^^^^^   ^ ^^^   ^^^^ ^
+FIMO hit
+
+dice_genetic   edits=25  P(bound): 0.006 -> 1.000   second model: 1.000
+pos        30        40        50        60        70
+original GCATGCCAGCCAATGGCAGCGGGTCTGACTGCCCATGCAGGTCACGC
+counterf GCGCCCTGCCCCCTGGTGGCAGCACTCAGAACTGCATCAGCAGACGC
+edits      ^^^ ^^^  ^^   ^^  ^ ^^  ^ ^^^ ^^^^^   ^^^
+FIMO hit      [-------------]
+FIMO hit        [-------------]
+         created CTGCCCCCTGGTGGC (-) at 33-47, p = 2.0e-08
+         created GCCCCCTGGTGGCAG (+) at 35-49, p = 7.4e-05
+
+greedy         edits= 2  P(bound): 0.006 -> 0.809   second model: 0.139
+pos        30        40        50        60        70
+original GCATGCCAGCCAATGGCAGCGGGTCTGACTGCCCATGCAGGTCACGC
+counterf GCATGCCAGCCAATGGCAGCGGCTCTGACTGCCCCTGCAGGTCACGC
+edits                          ^           ^
+FIMO hit
+
+greedy         edits= 2  P(bound): 0.006 -> 0.999   second model: 0.606
+pos        30        40        50        60        70
+original GCATGCCAGCCAATGGCAGCGGGTCTGACTGCCCATGCAGGTCACGC
+counterf GCATGCCAGCCAATGGCAGCGGGTCTGACTCCCCCTGCAGGTCACGC
+edits                                  ^   ^
+FIMO hit                            [-------------]
+         created ACTCCCCCTGCAGGT (-) at 55-69, p = 2.6e-05
+
+greedy         edits= 2  P(bound): 0.006 -> 0.928   second model: 0.081
+pos        30        40        50        60        70
+original GCATGCCAGCCAATGGCAGCGGGTCTGACTGCCCATGCAGGTCACGC
+counterf GCATGCCAGCCAATGGCAGCGGGTCTGACTGCCCCTACAGGTCACGC
+edits                                      ^ ^
+FIMO hit
+
+greedy         edits= 2  P(bound): 0.006 -> 0.715   second model: 0.985
+pos        30        40        50        60        70
+original GCATGCCAGCCAATGGCAGCGGGTCTGACTGCCCATGCAGGTCACGC
+counterf GCATGCCAGCTAGTGGCAGCGGGTCTGACTGCCCATGCAGGTCACGC
+edits              ^ ^
+FIMO hit   [-------------]
+         created ATGCCAGCTAGTGGC (-) at 30-44, p = 6.2e-05
+
+===== query #2 (test index 219) =====
+dice_gradient  edits=10  P(bound): 0.001 -> 0.688   second model: 0.328
+pos        30        40        50        60        70
+original CAGGAAGCAACTTGCCCGGCTCTGTACCTCACCCAAGGGCCGGAGCA
+counterf CACCGCCAAACTTGCCCGGTTCTGTACCTCCCCCTAGGGCCGTAGCA
+edits      ^^^^^^           ^          ^   ^       ^
+FIMO hit
+
+dice_gradient  edits=22  P(bound): 0.001 -> 1.000   second model: 1.000
+pos        30        40        50        60        70
+original CAGGAAGCAACTTGCCCGGCTCTGTACCTCACCCAAGGGCCGGAGCA
+counterf CACTATAGATAATTTGCTGTTCTACGGCGCCCCCTAGCGGCGGAGCA
+edits      ^^ ^^^ ^^^ ^^^ ^ ^   ^^^^ ^ ^   ^  ^ ^
+FIMO hit                           [-------------]
+         created GCGCCCCCTAGCGGC (-) at 54-68, p = 3.0e-07
+
+dice_gradient  edits=10  P(bound): 0.001 -> 1.000   second model: 0.999
+pos        30        40        50        60        70
+original CAGGAAGCAACTTGCCCGGCTCTGTACCTCACCCAAGGGCCGGAGCA
+counterf CAGGAAGCAATTTTCGAGGCTCTATACCGCCCCCTGTGGCCGGAGCA
+edits              ^  ^ ^^      ^    ^ ^   ^^^
+FIMO hit
+
+dice_gradient  edits=16  P(bound): 0.001 -> 1.000   second model: 1.000
+pos        30        40        50        60        70
+original CAGGAAGCAACTTGCCCGGCTCTGTACCTCACCCAAGGGCCGGAGCA
+counterf CATGAAGAAACAGCGAGTGCTCTCTACCGCCCCCTGTGGGCGGAGCA
+edits      ^    ^   ^^^^^^^     ^    ^ ^   ^^^  ^
+FIMO hit                           [-------------]
+         created CCGCCCCCTGTGGGC (-) at 54-68, p = 1.8e-05
+
+dice_genetic   edits=27  P(bound): 0.001 -> 1.000   second model: 1.000
+pos        30        40        50        60        70
+original CAGGAAGCAACTTGCCCGGCTCTGTACCTCACCCAAGGGCCGGAGCA
+counterf CAAGACTGTTCCCTCGCCTGCCTCTAGATGGCGATACCTCTGCAGCA
+edits      ^  ^^^^^ ^^^ ^ ^^^^  ^  ^^ ^^ ^^^ ^^^ ^ ^
+FIMO hit                    [-------------]
+         created GCCTCTAGATGGCGA (+) at 47-61, p = 3.6e-06
+
+dice_genetic   edits=26  P(bound): 0.001 -> 0.534   second model: 0.982
+pos        30        40        50        60        70
+original CAGGAAGCAACTTGCCCGGCTCTGTACCTCACCCAAGGGCCGGAGCA
+counterf CACGCGGCGTTAGGGAGCACTGCATAGAGTCCCCCAAGGTGGTAGCA
+edits      ^ ^^  ^^^^^ ^^^^^  ^^^  ^^^^^   ^ ^  ^^ ^
+FIMO hit
+
+dice_genetic   edits=26  P(bound): 0.001 -> 1.000   second model: 1.000
+pos        30        40        50        60        70
+original CAGGAAGCAACTTGCCCGGCTCTGTACCTCACCCAAGGGCCGGAGCA
+counterf CAGAATTAGTCTTCCCTTCGCATCCACCAGGAGGAGGTAGAGGAGCA
+edits       ^ ^^^^^   ^  ^^^^^^ ^^   ^^^^^^ ^ ^^^^
+FIMO hit                       [-------------]
+FIMO hit                          [-------------]
+         created TCCACCAGGAGGAGG (+) at 50-64, p = 7.1e-06
+         created ACCAGGAGGAGGTAG (+) at 53-67, p = 5.1e-05
+
+dice_genetic   edits=27  P(bound): 0.001 -> 0.994   second model: 0.972
+pos        30        40        50        60        70
+original CAGGAAGCAACTTGCCCGGCTCTGTACCTCACCCAAGGGCCGGAGCA
+counterf CATTGTGAGGCTCCCAGGCTGAGGTAAGAGTGCCATCTGGAGGAGCA
+edits      ^^^^ ^^^  ^^ ^^ ^^^^^   ^^^^^^   ^^^ ^^
+FIMO hit                              [-------------]
+         created GTGCCATCTGGAGGA (-) at 57-71, p = 2.2e-06
+
+greedy         edits= 2  P(bound): 0.001 -> 0.624   second model: 0.289
+pos        30        40        50        60        70
+original CAGGAAGCAACTTGCCCGGCTCTGTACCTCACCCAAGGGCCGGAGCA
+counterf CAGGAAGCAACTTGCACGGCTCTGTACCTCCCCCAAGGGCCGGAGCA
+edits                   ^              ^
+FIMO hit
+
+greedy         edits= 2  P(bound): 0.001 -> 0.887   second model: 0.962
+pos        30        40        50        60        70
+original CAGGAAGCAACTTGCCCGGCTCTGTACCTCACCCAAGGGCCGGAGCA
+counterf CAGGAAGCAACTTGCCCGGCTCTGTACCTCCCCCAAGGGGCGGAGCA
+edits                                  ^        ^
+FIMO hit
+
+greedy         edits= 2  P(bound): 0.001 -> 0.878   second model: 0.713
+pos        30        40        50        60        70
+original CAGGAAGCAACTTGCCCGGCTCTGTACCTCACCCAAGGGCCGGAGCA
+counterf CAGGAAGCAACTTGCCCGGCTCTGTACCTCCCCCTAGGGCCGGAGCA
+edits                                  ^   ^
+FIMO hit
+
+greedy         edits= 2  P(bound): 0.001 -> 0.519   second model: 0.353
+pos        30        40        50        60        70
+original CAGGAAGCAACTTGCCCGGCTCTGTACCTCACCCAAGGGCCGGAGCA
+counterf CAGGAAGCAACTTGCACGGCTCTGTACCTCCCCCAAGGGCCGGAGCA
+edits                   ^              ^
+FIMO hit

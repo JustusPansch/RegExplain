@@ -1,0 +1,34 @@
+{
+  "padded": {
+    "n_encoded_columns": 404,
+    "status": "returned",
+    "first_iter": [
+      3.804342754762666,
+      4.322150707244873,
+      0.9183984994888306
+    ],
+    "last_iter": [
+      -0.9605690823266267,
+      0.0,
+      1.6701236745575443e-05
+    ],
+    "loss_changed": true,
+    "iterations_logged": 300
+  },
+  "unpadded": {
+    "n_encoded_columns": 404,
+    "status": "UserConfigValidationException: No counterfactuals found for any of the query points! Kindly check your configuration.",
+    "first_iter": [
+      20611.103127904815,
+      4.322150707244873,
+      206073.90625
+    ],
+    "last_iter": [
+      5564.834859557667,
+      3.5839216709136963,
+      55612.0
+    ],
+    "loss_changed": true,
+    "iterations_logged": 300
+  }
+}

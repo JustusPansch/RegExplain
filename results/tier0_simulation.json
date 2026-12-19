@@ -1,0 +1,37 @@
+{
+  "information_content_bits": 8.54014175214812,
+  "information_content_uniform_bits": 9.094465091398131,
+  "n_per_simulation": 10000,
+  "seeds": {
+    "a": 1,
+    "b": 2
+  },
+  "ceiling_auroc": {
+    "a": {
+      "all": 0.9261885,
+      "test": 0.9352035555555557
+    },
+    "b": {
+      "all": 0.9216479200000001,
+      "test": 0.9322193980551786
+    }
+  },
+  "split_sizes_a": {
+    "train": 7000,
+    "val": 1500,
+    "test": 1500
+  },
+  "mask_fraction_a": 0.13828118811881188,
+  "split_sizes_b": {
+    "train": 7000,
+    "val": 1500,
+    "test": 1500
+  },
+  "mask_fraction_b": 0.13887722772277228,
+  "background": [
+    0.3,
+    0.2,
+    0.2,
+    0.3
+  ]
+}
